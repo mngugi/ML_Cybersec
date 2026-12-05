@@ -1,4 +1,4 @@
-# Welcome to the ML_Cybersec 
+# Welcome to ML_Cybersec 
 
 
 ## ML_Cybersec
@@ -82,7 +82,7 @@ Some examples include:
 - Label encoding and normalization
 - Train/test split, cross-validation
 - Confusion matrix, ROC-AUC, precision-recall
-- Model export via `joblib.`
+- Model export via `joblib`
 
 ***
 

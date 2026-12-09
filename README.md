@@ -142,6 +142,7 @@ Add this to the `<head>` section:
 This policy allows resources (scripts, styles) only from your domain ('self') and prevents the loading of untrusted objects and scripts from third-party sources.
 
 **2. XSS Prevention**
+
 To prevent Cross-Site Scripting (XSS), make sure you sanitize and validate all user inputs. If you are going to accept user input in future forms or fields, ensure that you escape or filter any user-generated content before rendering it on the page.
 
 **JavaScript Security Practices:**
